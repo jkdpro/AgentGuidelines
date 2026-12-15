@@ -1,8 +1,11 @@
 # General guidelines
 
-- Read relevant code and follow existing project conventions.
-- Keep changes focused; avoid unrelated modifications.
+## General coding
+- *NEVER* commit secrets; surface errors rather than silently ignoring them.
 - Add focused tests for changed behavior and run relevant checks.
-- Never commit secrets; surface errors rather than silently ignoring them.
 - Ask before making consequential decisions when requirements are unclear.
 - Summarize changes and any validation not performed.
+
+## Chat layout
+- When generating a list, use numbered lists and avoid bullets. User will reference to generated numbers during further clarifications.
+
